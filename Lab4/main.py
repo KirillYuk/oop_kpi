@@ -94,14 +94,17 @@ class App:
 
     def on_array_full(self):
         messagebox.showwarning(
-            APP_NAME, f"Масив заповнено: максимум {V.ARRAY_SIZE} об'єктів."
-        )
+            APP_NAME,
+            f"Масив заповнено: максимум {V.ARRAY_SIZE} об'єктів.",
+            parent=self.root,
+    )
 
     def show_about(self):
         messagebox.showinfo(
             "Про програму",
             f"{APP_NAME} - графічний редактор об'єктів\nГрупа ІМ-51, Ж = {V.ZH}",
-        )
+            parent=self.root,
+    )
 
 
 def main():
